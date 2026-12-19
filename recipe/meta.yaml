@@ -34,6 +34,10 @@ requirements:
     - r-whisker
     - r-sf
     - r-data.table
+    - r-rlang
+    - r-dbi
+    - r-duckdb
+    - r-dplyr
 
   run:
     - r-base
@@ -46,6 +50,10 @@ requirements:
     - r-whisker
     - r-sf
     - r-data.table
+    - r-rlang
+    - r-dbi
+    - r-duckdb
+    - r-dplyr
 
 test:
   commands:
