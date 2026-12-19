@@ -1,4 +1,4 @@
-{% set version = "2.7.27" %}
+{% set version = "2.7.28" %}
 
 {% set posix = 'm2-' if win else '' %}
 
@@ -10,7 +10,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/dataRetrieval_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/dataRetrieval/dataRetrieval_{{ version }}.tar.gz
-  sha256: 1772af19574fe0bbd1b2ec321487baeded2b9c44dffd468745964fe8b5c007b3
+  sha256: 96746f3d9c8c891ecdffc7c157c8c14b5b94d694e8524a1a0a60d3037faa0859
 
 build:
   noarch: generic
